@@ -1,0 +1,8 @@
+{
+  "name": "big-ceo-showcase",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": { "@upstash/redis": "^1.34.3" },
+  "devDependencies": { "vercel": "^39.0.0" }
+}
